@@ -37,7 +37,7 @@ with experience across blockchain execution and consensus clients. Before that I
 - go-ethereum: avoid announcing sparse blob txs to legacy peers ([go-ethereum#35589](https://github.com/ethereum/go-ethereum/pull/35589))
 
 **Avail: [avail-light](https://github.com/availproject/avail-light), [avail-core](https://github.com/availproject/avail-core)**
-- Polynomial multiproof integration for app clients ([avail-light#908](https://github.com/availproject/avail-light/pull/908), [avail-core#128](https://github.com/availproject/avail-core/pull/128))
+- Polynomial multiproof integration for light clients ([avail-light#908](https://github.com/availproject/avail-light/pull/908), [avail-core#128](https://github.com/availproject/avail-core/pull/128))
 - DHT diagnostics and p2p monitoring APIs ([avail-light#874](https://github.com/availproject/avail-light/pull/874), [avail-light#933](https://github.com/availproject/avail-light/pull/933))
 
 ## Research Background
