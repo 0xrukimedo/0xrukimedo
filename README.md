@@ -33,7 +33,7 @@ with experience across blockchain execution and consensus clients. Before that I
 - Native serving budgets and peer policy for Heimdall ([heimdall-v2#666](https://github.com/0xPolygon/heimdall-v2/pull/666), [cometbft#49](https://github.com/0xPolygon/cometbft/pull/49))
 
 **Ethereum**
-- EIP: eth/73, Indexed Cell Requests ([EIPs#12287](https://github.com/ethereum/EIPs/pull/12287))
+- EIP 8408: eth/73, Indexed Cell Requests ([EIPs#12287](https://github.com/ethereum/EIPs/pull/12287))
 - go-ethereum: avoid announcing sparse blob txs to legacy peers ([go-ethereum#35589](https://github.com/ethereum/go-ethereum/pull/35589))
 
 **Avail: [avail-light](https://github.com/availproject/avail-light), [avail-core](https://github.com/availproject/avail-core)**
